@@ -1,2 +1,2 @@
-* [Functions](../wiki/functions)
-* [Classes](../wiki/classes)
+- [Functions](../wiki/functions)
+- [Classes](../wiki/classes)
