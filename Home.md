@@ -4,5 +4,5 @@
 Coming soon!
 
 ## Documentation
-- [Functions](../wiki/Functions)
-- [Classes](../wiki/Classes)
+- [Functions](../wiki/functions)
+- [Classes](../wiki/classes)
