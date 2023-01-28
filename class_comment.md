@@ -3,7 +3,6 @@
 ```php
 class Comment {}
 ```
-
 The core class for comments. [View full source](../blob/master/includes/class-comment.php).
 
 ## Properties
@@ -11,7 +10,7 @@ The core class for comments. [View full source](../blob/master/includes/class-co
 private int $post
 ```
 The post the current comment belongs to.
-- Added: `Beta 1.1.0 snapshot 03`
+- Added: `Beta 1.1.0_snapshot_03`
 - [View source](../blob/master/includes/class-comment.php#L16)
 
 ## Methods
@@ -19,7 +18,7 @@ The post the current comment belongs to.
 public function __construct(int $post = 0)
 ```
 Class constructor.
-- Added: `Beta 1.1.0 snapshot 03`
+- Added: `Beta 1.1.0_snapshot_03`
 - Params:
   - `int $post` (optional) &mdash; The post the comment belongs to.
 - [View source](../blob/master/includes/class-comment.php#L25-L27)
@@ -28,7 +27,7 @@ Class constructor.
 public function createComment(array $data): string
 ```
 Create a new comment.
-- Added: `Beta 1.1.0 snapshot 04`
+- Added: `Beta 1.1.0_snapshot_04`
 - Params:
   - `array $data` &mdash; The comment data.
 - Return: `string`
@@ -38,7 +37,7 @@ Create a new comment.
 public function decrementVotes(int $id, string $type): int
 ```
 Decrement (decrease) the vote count.
-- Added: `Beta 1.1.0 snapshot 03`
+- Added: `Beta 1.1.0_snapshot_03`
 - Params:
   - `int $id` &mdash; The comment's id.
   - `string $type` &mdash; The vote type (downvotes).
@@ -49,7 +48,7 @@ Decrement (decrease) the vote count.
 public function deleteComment(int $id): void
 ```
 Delete a comment.
-- Added: `Beta 1.1.0 snapshot 04`
+- Added: `Beta 1.1.0_snapshot_04`
 - Params:
   - `int $id` &mdash; The comment's id.
 - [View source](../blob/master/includes/class-comment.php#L398-L407)
@@ -58,7 +57,7 @@ Delete a comment.
 public function getCommentAuthor(int $id): string
 ```
 Fetch a comment's author.
-- Added: `Beta 1.1.0 snapshot 03`
+- Added: `Beta 1.1.0_snapshot_03`
 - Params:
   - `int $id` &mdash; The comment's id.
 - Return: `string`
@@ -68,7 +67,7 @@ Fetch a comment's author.
 public function getCommentAuthorId(int $id): int
 ```
 Fetch a comment's author ID.
-- Added: `Beta 1.1.0 snapshot 04`
+- Added: `Beta 1.1.0_snapshot_04`
 - Params:
   - `int $id` &mdash; The comment's id.
 - Return: `int`
@@ -78,7 +77,7 @@ Fetch a comment's author ID.
 public function getCommentContent(int $id): string
 ```
 Fetch a comment's content.
-- Added: `Beta 1.1.0 snapshot 03`
+- Added: `Beta 1.1.0_snapshot_03`
 - Params:
   - `int $id` &mdash; The comment's id.
 - Return: `string`
@@ -88,7 +87,7 @@ Fetch a comment's content.
 public function getCommentCount(int $post): int
 ```
 Fetch the number of comments assigned to the current post.
-- Added: `Beta 1.1.0 snapshot 04`
+- Added: `Beta 1.1.0_snapshot_04`
 - Params:
   - `int $post` &mdash; The post's id.
 - Return: `int`
@@ -98,7 +97,7 @@ Fetch the number of comments assigned to the current post.
 public function getCommentDate(int $id): string
 ```
 Fetch a comment's submission date.
-- Added: `Beta 1.1.0 snapshot 03`
+- Added: `Beta 1.1.0_snapshot_03`
 - Params:
   - `int $id` &mdash; The comment's id.
 - Return: `string`
@@ -108,7 +107,7 @@ Fetch a comment's submission date.
 public function getCommentDownvotes(int $id): int
 ```
 Fetch a comment's number of downvotes.
-- Added: `Beta 1.1.0 snapshot 03`
+- Added: `Beta 1.1.0_snapshot_03`
 - Params:
   - `int $id` &mdash; The comment's id.
 - Return: `int`
@@ -118,7 +117,7 @@ Fetch a comment's number of downvotes.
 public function getCommentFeed(): void
 ```
 Construct a comment feed.
-- Added: `Beta 1.1.0 snapshot 03`
+- Added: `Beta 1.1.0_snapshot_03`
 - Params:
   - none
 - [View source](../blob/master/includes/class-comment.php#L229-L235)
@@ -127,7 +126,7 @@ Construct a comment feed.
 public function getCommentParent(int $id): int
 ```
 Fetch a comment's parent.
-- Added: `Beta 1.1.0 snapshot 04`
+- Added: `Beta 1.1.0_snapshot_04`
 - Params:
   - `int $id` &mdash; The comment's id.
 - Return: `int`
@@ -137,7 +136,7 @@ Fetch a comment's parent.
 public function getCommentPermalink(int $id): string
 ```
 Fetch a comment's permalink.
-- Added: `Beta 1.1.0 snapshot 03`
+- Added: `Beta 1.1.0_snapshot_03`
 - Params:
   - `int $id` &mdash; The comment's id.
 - Return: `string`
@@ -147,7 +146,7 @@ Fetch a comment's permalink.
 public function getCommentReplyBox(): void
 ```
 Construct the reply box for a comment feed.
-- Added: `Beta 1.1.0 snapshot 04`
+- Added: `Beta 1.1.0_snapshot_04`
 - Params:
   - none
 - [View source](../blob/master/includes/class-comment.php#L200-L221)
@@ -156,7 +155,7 @@ Construct the reply box for a comment feed.
 public function getCommentStatus(int $id): string
 ```
 Fetch a comment's status.
-- Added: `Beta 1.1.0 snapshot 03`
+- Added: `Beta 1.1.0_snapshot_03`
 - Params:
   - `int $id` &mdash; The comment's id.
 - Return: `string`
@@ -166,7 +165,7 @@ Fetch a comment's status.
 public function getCommentUpvotes(int $id): int
 ```
 Fetch a comment's number of upvotes.
-- Added: `Beta 1.1.0 snapshot 03`
+- Added: `Beta 1.1.0_snapshot_03`
 - Params:
   - `int $id` &mdash; The comment's id.
 - Return: `int`
@@ -176,7 +175,7 @@ Fetch a comment's number of upvotes.
 public function incrementVotes(int $id, string $type): int
 ```
 Increment (increase) the vote count.
-- Added: `Beta 1.1.0 snapshot 03`
+- Added: `Beta 1.1.0_snapshot_03`
 - Params:
   - `int $id` &mdash; The comment's id.
   - `string $type` &mdash; the vote type (upvotes)
@@ -197,7 +196,7 @@ Load a specified number of comments.
 public function updateComment(array $data): void
 ```
 Update an existing comment.
-- Added: `Beta 1.1.0 snapshot 05`
+- Added: `Beta 1.1.0_snapshot_05`
 - Params:
   - `array $data` &mdash; The comment data.
 - [View source](../blob/master/includes/class-comment.php#L384-L389)
