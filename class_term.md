@@ -1,0 +1,1 @@
+<sup>Navigate: [Home](../wiki) / [Classes](../wiki/classes) / Term</sup>
