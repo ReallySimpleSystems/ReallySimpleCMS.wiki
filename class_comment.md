@@ -4,7 +4,7 @@
 class Comment {}
 ```
 
-The core class for comments. [View full source](../../blob/master/includes/class-comment.php).
+The core class for comments. [View full source](../blob/master/includes/class-comment.php).
 
 ## Properties
 ```php
