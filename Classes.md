@@ -1,8 +1,8 @@
 <sup>Navigate: [Home](../wiki) / Classes</sup>
 
-- [Comment](../wiki/class-comment)
-- [Login](../wiki/class-login)
-- [Menu](../wiki/class-menu)
-- [Post](../wiki/class-post)
-- [Query](../wiki/class-query)
-- [Term](../wiki/class-term)
+- [Comment](../wiki/class_comment)
+- [Login](../wiki/class_login)
+- [Menu](../wiki/class_menu)
+- [Post](../wiki/class_post)
+- [Query](../wiki/class_query)
+- [Term](../wiki/class_term)
