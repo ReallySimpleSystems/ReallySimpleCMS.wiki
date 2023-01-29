@@ -14,6 +14,7 @@ The post the current comment belongs to.
 - [View source](../blob/master/includes/class-comment.php#L16)
 
 ## Methods
+### Public methods
 ```php
 public function __construct(int $post = 0)
 ```
