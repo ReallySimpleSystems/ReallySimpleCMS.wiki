@@ -1,2 +1,4 @@
 - [Functions](../wiki/functions)
 - [Classes](../wiki/classes)
+  - [Comment](../wiki/classes/class_comment)
+  - [Login](../wiki/classes/class_login)
