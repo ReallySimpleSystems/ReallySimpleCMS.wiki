@@ -1,1 +1,1 @@
-Copyright &copy; 2019-2023. All rights reserved.
+Copyright &copy; 2019-2024. All rights reserved.
